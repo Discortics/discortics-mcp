@@ -5,13 +5,12 @@
 <h1 align="center">Discortics MCP Server</h1>
 
 <p align="center">
-  <b>The Model Context Protocol (MCP) server for Discord.</b><br/>
+  <b>A hosted Discord MCP server for Claude, ChatGPT, Gemini and Cursor.</b><br/>
   Architect, configure, theme, and automate Discord servers directly from your AI agent conversations.
 </p>
 
 <p align="center">
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-22c55e.svg" alt="MCP Transport"/></a>
-  <a href="https://discortics.com"><img src="https://img.shields.io/badge/Status-Production%20Ready-3b82f6.svg" alt="Production Ready"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-amber.svg" alt="License"/></a>
   <a href="https://discord.com"><img src="https://img.shields.io/badge/Platform-Discord-5865F2.svg?logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://discortics.com/invite"><img src="https://img.shields.io/badge/Bot-Invite%20Discortics-7289da.svg" alt="Invite Discortics"/></a>
@@ -23,7 +22,7 @@
 
 Instead of spending hours manually configuring roles, categories, channels, permissions, intake tickets, and verification gates, the **Discortics MCP Server** connects modern AI coding assistants and agents (**Claude**, **Cursor**, **Grok**, **ChatGPT**, **Windsurf**, **LobeChat**) directly to the Discord ecosystem.
 
-Whether setting up a new server from scratch or non-destructively managing an active community with 50,000+ members:
+Use Discortics to set up a new Discord server or update an existing one:
 
 - **Complete Thematic Architecture**: Turn natural prompts (_"Cozy anime cafe"_, _"Cyberpunk esports clan"_, _"Open-source dev community"_) into harmonized channel hierarchies, unicode styling, topic banners, and matching role palettes.
 - **Orchestrate 20+ Modules**: Configure Verification gates, Support Tickets, Staff Applications, Button/Dropdown Self-Roles, Welcome/Leave onboarding, Starboards, Leveling, and Economy.
@@ -246,10 +245,11 @@ This repository packages the authoritative **`discord-server-architect`** skill 
 
 ## 🌐 Community & Ecosystem
 
-- **Website**: [discortics.com](https://discortics.com)
+- **Website**: [Discord MCP server and setup guides](https://discortics.com/mcp)
 - **Documentation**: [discortics.com/support](https://discortics.com/support)
 - **Discord Bot Invite**: [discortics.com/invite](https://discortics.com/invite)
-- **Registry Identifier**: `io.github.discortics/discortics`
+- **Registry Identifier**: [`com.discortics/discord-bot`](https://registry.modelcontextprotocol.io/v0/servers/com.discortics%2Fdiscord-bot/versions/latest)
+- **Connector directory**: [Discortics on Glama](https://glama.ai/mcp/connectors/com.discortics.api/discortics-discord-bot)
 
 ---
 
