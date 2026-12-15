@@ -29,7 +29,7 @@ Use Discortics to set up a new Discord server or update an existing one:
 - **Run Day-to-Day Operations**: Start, schedule or milestone-end giveaways, read and score pending applications then accept or deny them one approved step at a time, and check why an automation run failed.
 - **Any Channel Type**: Create text, voice, forum and stage channels (forum and stage need a Community server).
 - **Security & Anti-Raid Shields**: Run deep security audits and deploy AntiNuke burst protection, link restrictions, and automated AutoPilot spam defenses.
-- **Human-in-the-Loop Safety**: Zero mutations occur without human approval. Every architectural plan generates an immutable preview URL (`https://discortics.com/mcp/review/<id>`). The agent summarizes the changes and waits for explicit chat confirmation before applying them. Zero automated Administrator roles are ever created.
+- **Human-in-the-Loop Safety**: Zero mutations occur without human approval. Every plan gets a preview link (`https://discortics.com/mcp/review/<id>`). Its steps can't be edited after it's created, so any change means a new proposal, and it must be approved within 15 minutes. The agent summarizes the changes and waits for explicit chat confirmation before applying them. New roles are created with no permissions.
 
 ---
 
@@ -102,7 +102,21 @@ claude mcp add --transport http discortics https://api.discortics.com/mcp
 
 ---
 
-### 4. Windsurf
+### 4. ChatGPT
+
+Custom MCP servers are added from ChatGPT on the web. On Business, a workspace owner or admin has to add it. On Enterprise and Edu, admins can also give individual members permission.
+
+1. Open **Plugins**, select **+**, then **Add custom MCP server**.
+2. Name it **Discortics**, enter `https://api.discortics.com/mcp` under **Connection**, and choose **OAuth**.
+3. Review the risk warning, accept it, and select **Create as a plugin**.
+4. Install the plugin. When prompted, sign in with Discord and choose which servers to share.
+5. Start a new chat, type `@`, select **Discortics**, and ask it to list your servers.
+
+If you don't see **Add custom MCP server**, your plan or workspace doesn't allow it. See [OpenAI's custom MCP server guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) for current plan and permission rules.
+
+---
+
+### 5. Windsurf
 
 Add to `~/.codeium/windsurf/mcp_config.json`:
 
@@ -118,7 +132,7 @@ Add to `~/.codeium/windsurf/mcp_config.json`:
 
 ---
 
-### 5. Gemini CLI
+### 6. Gemini CLI
 
 Install the extension directly into Gemini CLI:
 
@@ -128,7 +142,7 @@ gemini extensions install Discortics/discortics-mcp
 
 ---
 
-### 6. LobeHub / LobeChat
+### 7. LobeHub / LobeChat
 
 In LobeChat, search for **Discortics** in the Marketplace or add a custom remote server:
 
@@ -137,7 +151,7 @@ In LobeChat, search for **Discortics** in the Marketplace or add a custom remote
 
 ---
 
-### 7. Generic MCP Client (Streamable HTTP)
+### 8. Generic MCP Client (Streamable HTTP)
 
 - **Endpoint**: `https://api.discortics.com/mcp`
 - **Transport**: `Streamable HTTP` (POST JSON-RPC 2.0 + SSE streaming)
@@ -237,7 +251,7 @@ This repository packages the authoritative **`discord-server-architect`** skill 
 ## 🔒 Security & Privacy Invariants
 
 1. **Human Review Invariant**: No mutations touch Discord until an authorized administrator confirms the proposal in chat.
-2. **Zero Administrator Roles**: Automated setup creates cosmetic, structural, or organizational roles with least-privilege permissions. Elevated admin rights remain strictly under manual owner control in Discord.
+2. **Zero Administrator Roles**: Roles created through MCP setup start with no permissions. Later changes can only grant everyday member permissions, never Administrator, moderation or management permissions. Elevated admin rights remain strictly under manual owner control in Discord.
 3. **No Credential Exposure**: The MCP server never handles Discord bot tokens, passwords, or personal credentials.
 4. **Tenant Isolation**: OAuth grants bind directly to the user's authenticated identity and explicitly selected Discord servers.
 
@@ -246,7 +260,7 @@ This repository packages the authoritative **`discord-server-architect`** skill 
 ## 🌐 Community & Ecosystem
 
 - **Website**: [Discord MCP server and setup guides](https://discortics.com/mcp)
-- **Documentation**: [discortics.com/support](https://discortics.com/support)
+- **Documentation**: [discortics.com/guides](https://discortics.com/guides)
 - **Discord Bot Invite**: [discortics.com/invite](https://discortics.com/invite)
 - **Registry Identifier**: [`com.discortics/discord-bot`](https://registry.modelcontextprotocol.io/v0/servers/com.discortics%2Fdiscord-bot/versions/latest)
 - **Connector directory**: [Discortics on Glama](https://glama.ai/mcp/connectors/com.discortics.api/discortics-discord-bot)
